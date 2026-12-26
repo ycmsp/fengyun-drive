@@ -17,6 +17,8 @@ https://pan.baidu.com/s/1_bxVXmGMIjDNArNJeou-ug?pwd=fywp
 配置视频教程:
 https://www.bilibili.com/video/BV1YnSuzWEMV/
 
+默认管理员帐号:admin ,密码:fengyun
+
 很简单:启动服务端,默认8080端口,并修改客户端里main.js里的default_server_url ,改为你自己的域名
 
 交流QQ群: 1061911185

@@ -16,7 +16,7 @@ PHP版本已停止更新,新版本演示
 百度网盘下载:
 https://pan.baidu.com/s/1_bxVXmGMIjDNArNJeou-ug?pwd=fywp
 
-QQ: 137879654
+QQ群: 1061911185
 电子邮件: 137879654@qq.com
 
 目前已支持的功能,用户端:

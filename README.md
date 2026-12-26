@@ -10,14 +10,18 @@
 文件传输和保存支持
 多行CDN支持
 
-PHP版本已停止更新,新版本演示
-<img width="2217" height="1453" alt="image" src="https://github.com/user-attachments/assets/ff6eeaf4-b036-48c2-9411-f7f800647a9a" />
 
 百度网盘下载:
 https://pan.baidu.com/s/1_bxVXmGMIjDNArNJeou-ug?pwd=fywp
 
-QQ群: 1061911185
-电子邮件: 137879654@qq.com
+交流QQ群: 1061911185
+Email: 137879654@qq.com
+
+
+PHP版本已停止更新,新版本演示
+<img width="2217" height="1453" alt="image" src="https://github.com/user-attachments/assets/ff6eeaf4-b036-48c2-9411-f7f800647a9a" />
+
+
 
 目前已支持的功能,用户端:
 
